@@ -1,0 +1,28 @@
+{
+  "name": "hookget",
+  "displayName": "HookGet",
+  "version": "1.0.0",
+  "description": "Webhook delivery, live dashboards and job monitoring: sources, retries, replay and alerts. Sign in with OAuth.",
+  "author": {
+    "name": "HookGet",
+    "email": "support@hookget.com",
+    "url": "https://hookget.com"
+  },
+  "homepage": "https://hookget.com/mcp/",
+  "repository": "https://github.com/shai-source/hookget-integrations",
+  "license": "MIT",
+  "keywords": [
+    "webhooks",
+    "webhook-delivery",
+    "dead-letter-queue",
+    "dashboards",
+    "heartbeat",
+    "uptime",
+    "mcp"
+  ],
+  "documentationUrl": "https://hookget.com/mcp/",
+  "supportUrl": "https://hookget.com/support/",
+  "privacyPolicyUrl": "https://hookget.com/privacy/",
+  "termsOfServiceUrl": "https://hookget.com/terms/",
+  "icon": "./assets/logo.png"
+}

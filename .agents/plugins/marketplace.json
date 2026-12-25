@@ -1,0 +1,20 @@
+{
+  "name": "hookget",
+  "interface": {
+    "displayName": "HookGet"
+  },
+  "plugins": [
+    {
+      "name": "hookget",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hookget"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

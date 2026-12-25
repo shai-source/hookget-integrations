@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hookget": {
+      "type": "streamable-http",
+      "url": "https://api.hookget.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "hookget",
+  "version": "1.7.0",
+  "description": "Webhook delivery, live dashboards and job monitoring: sources, retries, replay and alerts. Sign in with OAuth.",
+  "mcpServers": {
+    "hookget": {
+      "httpUrl": "https://api.hookget.com/mcp"
+    }
+  }
+}

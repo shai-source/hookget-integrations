@@ -1,0 +1,15 @@
+{
+  "name": "hookget",
+  "description": "HookGet: webhook delivery, live dashboards and job monitoring, from your AI assistant.",
+  "owner": {
+    "name": "HookGet",
+    "email": "support@hookget.com"
+  },
+  "plugins": [
+    {
+      "name": "hookget",
+      "source": "./plugins/hookget",
+      "description": "Webhook delivery, live dashboards and job monitoring: sources, retries, replay and alerts. Sign in with OAuth."
+    }
+  ]
+}

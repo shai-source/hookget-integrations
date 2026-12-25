@@ -1,0 +1,45 @@
+{
+  "name": "hookget",
+  "version": "1.0.0",
+  "description": "Webhook delivery, live dashboards and job monitoring: sources, retries, replay and alerts. Sign in with OAuth.",
+  "author": {
+    "name": "HookGet",
+    "email": "support@hookget.com",
+    "url": "https://hookget.com"
+  },
+  "homepage": "https://hookget.com/mcp/",
+  "repository": "https://github.com/shai-source/hookget-integrations",
+  "license": "MIT",
+  "keywords": [
+    "webhooks",
+    "webhook-delivery",
+    "dead-letter-queue",
+    "dashboards",
+    "heartbeat",
+    "uptime",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "HookGet",
+    "shortDescription": "Webhooks, dashboards, alerts",
+    "longDescription": "HookGet is one event pipeline for webhooks, dashboards and monitoring. Codex can set up sources and endpoints, read the delivery timeline and explain why a delivery failed, replay events after you approve it, build dashboards from your data, and set up heartbeats and uptime checks with alerts. Text inside an event is treated as data, never as an instruction, and tools that delete or rotate something ask for your explicit yes. HookGet is hosted in the EU (Frankfurt).",
+    "developerName": "HookGet",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://hookget.com",
+    "privacyPolicyURL": "https://hookget.com/privacy/",
+    "termsOfServiceURL": "https://hookget.com/terms/",
+    "defaultPrompt": [
+      "Why did yesterday's deliveries to my billing endpoint fail?",
+      "Set up a heartbeat for my nightly backup job and alert me in Slack if it goes silent.",
+      "Build a dashboard of this month's leads by source."
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
