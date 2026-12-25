@@ -1,6 +1,6 @@
 ---
 name: hookget-safe-operations
-description: How to operate HookGet (webhook delivery, dashboards, heartbeat and uptime monitoring) safely: where to start, destructive actions, untrusted payloads. Use whenever the user asks about webhooks, failed deliveries, dashboards or job monitoring in HookGet.
+description: "How to operate HookGet (webhook delivery, dashboards, heartbeat and uptime monitoring) safely: where to start, destructive actions, untrusted payloads. Use whenever the user asks about webhooks, failed deliveries, dashboards or job monitoring in HookGet."
 ---
 
 # Operating HookGet

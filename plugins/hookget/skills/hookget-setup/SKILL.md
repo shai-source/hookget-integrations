@@ -1,6 +1,6 @@
 ---
 name: hookget-setup
-description: Connect a person to HookGet and take them to their first working result. Use when the user asks to set up, connect, sign up for or get started with HookGet, webhook delivery, live dashboards, heartbeat or uptime monitoring.
+description: "Connect a person to HookGet and take them to their first working result. Use when the user asks to set up, connect, sign up for or get started with HookGet, webhook delivery, live dashboards, heartbeat or uptime monitoring."
 ---
 
 # Set up HookGet
