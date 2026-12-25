@@ -155,7 +155,6 @@ team members is not available through this connection.
 - Docs for AI assistants: https://hookget.com/mcp/
 - Security: https://hookget.com/security/
 - Privacy: https://hookget.com/privacy/
-- Terms: https://hookget.com/terms/
 - Support: support@hookget.com
 
 ## What is in this repository

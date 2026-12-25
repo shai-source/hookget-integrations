@@ -33,7 +33,6 @@
     ],
     "websiteURL": "https://hookget.com",
     "privacyPolicyURL": "https://hookget.com/privacy/",
-    "termsOfServiceURL": "https://hookget.com/terms/",
     "defaultPrompt": [
       "Why did yesterday's deliveries to my billing endpoint fail?",
       "Set up a heartbeat for my nightly backup job and alert me in Slack if it goes silent.",
